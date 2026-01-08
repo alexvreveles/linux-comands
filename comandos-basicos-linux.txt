@@ -1,0 +1,17 @@
+                      Comandos basicos de la terminal linux
+
+
+pwd: Te muestra en pantaya la ruta donde estas situado .
+
+ls: lista todos los archivos que se encuengtran almacenados em las carpetas o directorios del usuario. 
+ 
+ls -al: Lista todos los archivos del directorio incluso los ocultos con informacion de permisos etc . 
+
+clear: Limpia toda la pantalla del Bash.
+
+cd: Te ayuda a una ruta acompa;ando el comando con el directorio especifico al que se quiere lllegar 
+
+
+
+ 
+   
